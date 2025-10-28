@@ -1,0 +1,5 @@
+  #tabss::-webkit-scrollbar{
+   display: flex;
+   overflow-x: auto;
+   width: 0;
+  }

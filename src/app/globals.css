@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@font-face {
+  font-family: "AkiraExpanded";
+  src: url("/fonts/AkiraExpanded.otf") format("opentype");
+}
+
+.join-from input,select, textarea{
+  @apply bg-transparent text-black
+}
+
+body{
+  background-color: white;
+}
+
+.main-box-shadow {
+    box-shadow: rgba(0, 0, 0, 0.05) 0px 6px 24px 0px, rgba(0, 0, 0, 0.08) 0px 0px 0px 1px;
+}
+input[type="time"]::-webkit-calendar-picker-indicator {
+  display: inline;
+}
+@font-face {
+  font-family: "PoppinsRegular";
+  src: url("/fonts/Poppins-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+.btnPrimary {
+  @apply bg-[#ED47FF] text-black text-[18px] py-2 px-4 rounded-[10px];
+}
+
+.form-inputs {
+  @apply flex h-10 w-full border border-[#737373] px-4 py-2 text-sm outline-none focus:border-primary1 disabled:cursor-not-allowed disabled:opacity-50 rounded-[10px];
+}
+
+.font-akira-expanded {
+  font-family: "AkiraExpanded";
+}
+
+.font-heading {
+  font-family: "AkiraBold";
+}
+
+.font-regular-poppins {
+  font-family: "PoppinsRegular";
+}
+
+.btnPrimary {
+  @apply bg-[#ED47FF] text-black text-[18px] py-2 px-4 rounded-[10px];
+}
+
+.custom-calendar .rdp-weekday {
+  font-size: 24px !important;
+  /* Base font size */
+}
+
+.custom-calendar .rdp-day {
+  font-size: 24px !important;
+  /* Base font size */
+}
+
+.rdp-caption_label {
+  font-size: 24px !important;
+  /* Base font size */
+}
+
+
+#tabss::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+}
+
+#tabss {
+  -ms-overflow-style: none;
+  /* IE & Edge */
+  scrollbar-width: none;
+  /* Firefox */
+}
+
+.join-talent-input {
+ @apply mt-3 w-full border border-[#000000] rounded-[12px] px-3 py-4 outline-none text-[16px] 
+}
+.join-talent-lable {
+ @apply leading-[80%] text-[22px] font-[500] text-[#040404] mb-2
+}
+
+.he-she{
+  @apply w-[176px] h-[72px] rounded-[12px] border-[2.58px] border-[#3F3B45] text-[18px]  transition-colors font-[500] leading-[80%]
+}
+
+.responsive-headings-text{
+  @apply text-[24px] sm:text-[32px] md:text-[40px] lg:text-[48px]
+}
+.responsive-sub-headings-text{
+  @apply text-[14px] sm:text-[18px]
+}
